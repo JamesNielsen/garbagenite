@@ -1,3 +1,6 @@
+media:
+  input: public/uploads
+  output: /uploads
 content:
   - name: nites
     label: Nites
@@ -7,7 +10,8 @@ content:
     filename: "{year}-{month}-{day}-{primary}.md"
     view:
       primary: title
-      sort: date
+      sort:
+        - date
       order: desc
     fields:
       - name: title
