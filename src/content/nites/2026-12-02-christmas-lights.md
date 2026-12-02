@@ -11,4 +11,6 @@ drinks:
   - Modelo Oro
   - Smirnoff Ice
   - Find Wunder blood orange bitters
+  - Belching Beaver Death by Blueberry
+  - Cosmic Lounge
 ---
