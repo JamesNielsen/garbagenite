@@ -1,7 +1,7 @@
 ---
 title: Winter’s Here
 date: 2026-12-15
-attendees: Al, Dan, Shawn, James, Tim and Andy
+attendees: Al, Dan, Shawn, James, Tim,  Andy and Matt
 topics:
   - Hot Totties
   - "Pretzels "
