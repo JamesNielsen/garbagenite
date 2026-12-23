@@ -1,7 +1,10 @@
 ---
 title: Hot Toddy’s
 date: 2026-12-23
-attendees: "Al, Dan, Rick, Shawn, James, Scott, Andy, Joe, and Tim "
+attendees: Al, Dan, Rick, Shawn, James, Scott, Andy, Joe, Tim and Matt
+topics:
+  - Wild suck
+  - AI
 drinks:
   - "Hot Toddy’s "
   - "Coors Light "
