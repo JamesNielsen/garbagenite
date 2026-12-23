@@ -5,6 +5,7 @@ attendees: Al, Dan, Rick, Shawn, James, Scott, Andy, Joe, Tim and Matt
 topics:
   - Wild suck
   - AI
+  - Rick Pics
 drinks:
   - "Hot Toddy’s "
   - "Coors Light "
