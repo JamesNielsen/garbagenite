@@ -1,7 +1,7 @@
 ---
 title: Hot Toddy’s
 date: 2026-12-23
-attendees: Al, Dan, Rick, Shawn, James, Scott, Andy and Joe
+attendees: "Al, Dan, Rick, Shawn, James, Scott, Andy, Joe, and Tim "
 drinks:
   - "Hot Toddy’s "
   - "Coors Light "
