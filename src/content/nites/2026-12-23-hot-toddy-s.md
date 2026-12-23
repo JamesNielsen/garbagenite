@@ -1,7 +1,7 @@
 ---
 title: Hot Toddy’s
 date: 2026-12-23
-attendees: Al, Dan, Rick, Shawn, James, Scott, Andy, Joe, Tim and Matt
+attendees: Al, Dan, Rick, Shawn, James, Scott, Andy, Joe, Tim and Tor
 topics:
   - Wild suck
   - AI
