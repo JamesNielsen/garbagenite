@@ -18,4 +18,5 @@ drinks:
   - Troll Way
   - Smirnoff Ice
   - Gin N Sprite
+  - Mosh Pit
 ---
