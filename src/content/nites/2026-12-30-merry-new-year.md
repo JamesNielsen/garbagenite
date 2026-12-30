@@ -5,6 +5,9 @@ attendees: Al, Dan, Shawn, James and Andy
 topics:
   - Bills over Vikings
   - WorkFabric AI
+  - Foxes
+  - "Internal inspections "
+  - Rick Pics
 drinks:
   - Coors Light
   - Mich Golden Light
