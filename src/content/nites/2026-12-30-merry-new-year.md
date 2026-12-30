@@ -1,7 +1,7 @@
 ---
 title: Merry New Year
 date: 2026-12-30
-attendees: Al, Dan, Shawn, James and Andy
+attendees: Al, Dan, Shawn, James, Andy and Kelly
 topics:
   - Bills over Vikings
   - WorkFabric AI
