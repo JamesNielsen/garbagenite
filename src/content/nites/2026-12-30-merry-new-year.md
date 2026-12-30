@@ -12,4 +12,6 @@ drinks:
   - Gumball Head
   - Axe Man
   - Hooey
+  - Troll Way
+  - Smirnoff Ice
 ---
