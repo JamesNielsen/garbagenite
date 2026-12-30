@@ -17,4 +17,5 @@ drinks:
   - Hooey
   - Troll Way
   - Smirnoff Ice
+  - Gin N Sprite
 ---
