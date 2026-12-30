@@ -1,0 +1,15 @@
+---
+title: Merry New Year
+date: 2026-12-30
+attendees: Al, Dan, Shawn, James and Andy
+topics:
+  - Bills over Vikings
+  - WorkFabric AI
+drinks:
+  - Coors Light
+  - Mich Golden Light
+  - Little Geezer
+  - Gumball Head
+  - Axe Man
+  - Hooey
+---
